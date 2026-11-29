@@ -1,6 +1,6 @@
 # whip_media_props
 
-Prop pictures for [WHIP](https://github.com/WHIPFX/txAdmin-recipe)'s furniture catalog and prop pickers: 14,637
+Prop pictures for [WHIP](https://github.com/WHIPFX/txAdmin-recipe)'s furniture catalog and prop pickers: 14,636
 pictures, one per model.
 
 It's one of WHIP's five media packs, which hold the pictures, videos and map that `whip_core` shows. They're kept apart
