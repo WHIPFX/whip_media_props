@@ -4,7 +4,7 @@ game 'gta5'
 name 'whip_media_props'
 author 'Whippy'
 description 'whip\'s prop pictures: the furniture catalog and the object viewer.'
-version '1.0.0'
+version '1.0.1'
 whip_updates 'WHIPFX/whip_media_props'   -- whip_core checks this repository's releases for a newer version
 lua54 'yes'
 
